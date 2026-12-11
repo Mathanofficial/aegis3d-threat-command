@@ -1,0 +1,6 @@
+{
+  "name": "Aegis3D",
+  "description": "Real-time 3D attack surface reconnaissance, global threat intelligence globe, live CISA/OSV zero-day streams, and AI remediation playbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

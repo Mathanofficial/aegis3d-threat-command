@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-obsidian: #05070B;
+  --color-obsidian-surface: #0B1018;
+  --color-obsidian-elevated: #111824;
+  --color-obsidian-border: #1C2638;
+  --color-cyan-signal: #06B6D4;
+  --color-cyan-bright: #22D3EE;
+  --color-crimson-alert: #EF4444;
+  --color-crimson-bright: #F43F5E;
+  --color-amber-warn: #F59E0B;
+  --color-emerald-ok: #10B981;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #05070B;
+    color: #E6EDF7;
+    font-family: var(--font-sans);
+    letter-spacing: 0.01em;
+    overflow: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle dark scrollbars for analytical panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080C12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F2B3F;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334666;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  html, body, #root {
+    height: auto !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  header, canvas, .no-print {
+    display: none !important;
+  }
+}
